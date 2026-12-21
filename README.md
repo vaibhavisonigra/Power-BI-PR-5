@@ -143,7 +143,8 @@ The dashboard helps answer important business questions:
 Add your dashboard screenshots below:
 
 ### Executive Overview
-![Executive Overview] <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/94be18a5-77ad-42cd-8f0e-b61074db0990" />
+![Executive Overview] <img width="670" height="375" alt="Screenshot 2026-12-21 133327" src="https://github.com/user-attachments/assets/952a9bbe-adaa-44d0-9ffb-0d6632f54a68" />
+
 
 
 ### Regional Performance
