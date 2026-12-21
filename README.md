@@ -40,6 +40,8 @@ The main objective is to help business stakeholders monitor performance, identif
 - Profit Margin Analysis
 - Top Performing States
 - Geographical Sales Performance
+- <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/94be18a5-77ad-42cd-8f0e-b61074db0990" />
+
 
 ### 3. Product Analytics
 - Product-wise Revenue
@@ -48,7 +50,8 @@ The main objective is to help business stakeholders monitor performance, identif
 - Top 10 Products
 - Inventory Analysis
 - Revenue and Profit Comparison
-- <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/9ef3b435-cafd-46b1-9d4b-cd83d82808a5" />
+- <img width="676" height="379" alt="Screenshot 2026-12-21 133434" src="https://github.com/user-attachments/assets/85521fe4-1555-4969-a752-4a2a5649267a" />
+
 
 
 ### 4. Dealer Performance
