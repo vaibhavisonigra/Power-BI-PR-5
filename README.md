@@ -1,12 +1,182 @@
-🎨 Asian Paints Analytics — Executive BI PortalAn interactive, 6-page Power BI Executive Dashboard designed to track revenue, regional profitability, product performance, dealer networks, and 6-month growth forecasts across India.🎥 Live Dashboard Walkthrough📌 Table of ContentsProject OverviewKey Highlights at a GlanceProject ArchitectureDashboard Pages & Visual BreakdownTools & Technical StackGetting Started📖 Project OverviewThe Asian Paints Analytics Executive BI Portal (PR-5) transforms multi-dimensional sales, product, and dealer data into a unified decision-making cockpit. Built with a cohesive corporate blue theme, a persistent left-hand navigation sidebar, and global dynamic slicers (Date, Region, Category, Dealer Type), the dashboard enables leadership to drill down seamlessly from a national overview to state, product, and dealer-level insights.⚡ Key Highlights at a GlanceMetricValueScopeTotal Revenue₹701.66Overall PortfolioTotal Profit₹228.03Overall PortfolioProfit Margin32.50%Net ProfitabilityTotal Orders300,000Transactions AnalyzedProduct Catalog501SKUs Tracked (3,721.8 Avg. Turnover)Dealer Network5,001Active Dealers (₹14.03L Avg. Revenue)📁 Project Architectureasian-paints-powerbi-analytics/
-├── assets/
-│   ├── dashboard-walkthrough.gif   # Full walkthrough: Home to Trends
-│   ├── executive-overview.gif      # Live slicers & KPI interactions
-│   ├── regional-drilldown.gif      # India map & state cross-filtering
-│   ├── product-analytics.gif       # Category donut & scatter plot filtering
-│   └── dealer-trends.gif           # Dealer map & YTD forecast transitions
-├── data/                           # Source datasets (Sales, Products, Dealers, Regions)
-├── PR-5.pbix                       # Main Power BI report file (6 pages)
-└── README.md                       # Project documentation
-📊 Dashboard Pages & Visual Breakdown1. 🏠 Home — Welcome PortalCentral landing page serving as an executive summary and one-click navigation hub.Navigation Hub: Prominent Explore Dashboard action button + sidebar routing.Headline KPIs: Total Revenue, Total Profit, and Target Achievement (%).Snapshot Visuals: Sales & Revenue Trend (Area/Line Chart) and Sales by Region (Donut Chart across North, West, East, and South).2. 📈 Executive OverviewHigh-level snapshot of overall business performance against targets.KPIs Tracked: Total Revenue (₹701.66), Total Profit (₹228.03), Profit Margin (32.50%), Total Orders (300,000), Target Achievement (9.29%).Core Visuals:Monthly Revenue Trend — Line ChartRevenue vs. Target (Monthly) — Clustered Column ChartRevenue by Category — Treemap (Decorative, Wood Finishes, Waterproofing, Industrial Coatings, etc.)Revenue by Region — Filled MapExecutive Scorecard (vs. Target) — Structured Matrix3. 🗺️ Regional PerformanceGranular geographic analysis across Zones, States, and Cities.KPIs Tracked: Total Revenue, Total Profit, Target Achievement (%), Total Orders, Profit Margin (%).Core Visuals:Revenue by Region — Filled Map of IndiaRevenue by Region (Ranking) — Summary Table with % ContributionTop 10 States by Revenue — Horizontal Bar ChartRevenue vs. Target by Region — Clustered Column ChartProfit Margin % Heatmap — Color-Coded State × Region Matrix4. 📦 Product AnalyticsEvaluate portfolio mix, SKU profitability, and inventory velocity.KPIs Tracked: Total Revenue, Total Profit, Profit Margin (%), Total Products (501), Avg. Inventory Turnover (3,721.8).Core Visuals:Top 10 Products by Revenue & Profit — Dual Bar ChartsCategory Contribution — Donut Chart with Breakdown TableInventory Turnover by Category — Column ChartTop Products by Revenue — Detailed MatrixRevenue vs. Profit Correlation — Scatter Plot5. 🤝 Dealer PerformanceMonitor dealer network health, visit frequency, and geographic footprint.KPIs Tracked: Total Dealer Revenue, Total Profit, Total Dealers (5,001), Total Orders, Avg. Revenue per Dealer (₹14.03 Lakhs), Avg. Dealer Visits (180,000).Core Visuals:Top 10 Dealers by Revenue — Bar ChartRevenue per Dealer (Distribution) — Histogram / Column ChartDealer Visits Trend (Monthly) — Area / Line ChartDealer Type Distribution — Donut Chart & Breakdown TableRevenue by Dealer Type — Clustered Column ChartDealer Location Map — Geographical Bubble Map6. 🔮 Trends & Executive SummaryTime-intelligence insights covering YTD performance, YoY growth, and forward forecasting.KPIs Tracked: YTD Revenue (₹176.17), YTD Profit (₹57.23), Profit Margin (%), YoY Revenue Growth (0.22%), YoY Profit Growth (0.10%), Total Orders.Core Visuals:Monthly Revenue & Profit Trends — Multi-FY Comparison Line ChartsExecutive Scorecard (vs. Target) — Matrix TableYTD Revenue (Cumulative) — Area ChartRevenue Forecast (Next 6 Months) — Predictive Line ChartYoY Growth Trend (%) — Area / Line Chart🛠️ Tools & Technical StackMicrosoft Power BI Desktop — End-to-end data modeling, relationships, and interactive reporting.DAX (Data Analysis Expressions) — Custom measures for KPIs, YTD, YoY Growth, Profit Margin %, and Target Achievement.Custom UI/UX Design — Consistent corporate color palette, custom navigation panel, and clean visual hierarchy.🚀 Getting StartedClone the repository:Bashgit clone https://github.com/<your-username>/asian-paints-powerbi-analytics.git
-Install Power BI Desktop (if not already installed).Open PR-5.pbix in Power BI Desktop.Click Refresh on the Home ribbon to load the connected data sources.Click Explore Dashboard on the Home portal or use the left navigation panel to explore all 6 pages.Built with Power BI & DAX for Data-Driven Executive Decisions
+# 🎨 Asian Paints – Sales & Business Performance Analytics
+
+### Power BI | Business Intelligence | Data Analytics
+
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
+![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green?logo=microsoftexcel)
+![Status](https://img.shields.io/badge/Project-Completed-success)
+
+## 📊 Project Overview
+
+The **Asian Paints Sales & Business Performance Analytics** project is an interactive Power BI dashboard designed to analyze business performance across sales, products, regions, dealers, and time periods.
+
+The project transforms raw business data into meaningful insights through interactive visualizations, KPI tracking, trend analysis, forecasting, and performance comparisons.
+
+The main objective is to help business stakeholders monitor performance, identify growth opportunities, and make data-driven decisions.
+
+## 🎬 Dashboard Demo
+
+![Dashboard Demo]<img width="636" height="370" alt="Screenshot 2026-12-21 133305" src="https://github.com/user-attachments/assets/b1f67039-165a-4806-8df3-5434fc4d87af" />
+
+
+
+
+## 📌 Dashboard Pages
+
+### 1. Executive Overview
+- Total Revenue and Total Profit
+- Profit Margin %
+- Total Orders
+- Revenue and Profit performance
+- Target Achievement %
+- Key business performance indicators
+- <img width="670" height="375" alt="Screenshot 2026-12-21 133327" src="https://github.com/user-attachments/assets/2c310bd2-c692-40db-a05b-823f0caaa394" />
+
+
+### 2. Regional Performance
+- Revenue by Region
+- State-wise Revenue Analysis
+- Regional Target vs Actual
+- Profit Margin Analysis
+- Top Performing States
+- Geographical Sales Performance
+
+### 3. Product Analytics
+- Product-wise Revenue
+- Product-wise Profit
+- Category Contribution
+- Top 10 Products
+- Inventory Analysis
+- Revenue and Profit Comparison
+- <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/9ef3b435-cafd-46b1-9d4b-cd83d82808a5" />
+
+
+### 4. Dealer Performance
+- Total Dealer Revenue
+- Total Dealer Profit
+- Total Dealers and Orders
+- Top 10 Dealers by Revenue
+- Revenue per Dealer Distribution
+- Dealer Visits Trend
+- Dealer Satisfaction Analysis
+- Revenue by Dealer Type
+- Dealer Location Analysis
+- <img width="670" height="374" alt="Screenshot 2026-12-21 133451" src="https://github.com/user-attachments/assets/5cb4baae-bfb3-46fc-af8e-5aaa7e6f8581" />
+
+
+### 5. Trends & Executive Summary
+- Monthly Revenue Trend
+- Monthly Profit Trend
+- Year-to-Date Revenue Analysis
+- Revenue Forecast for Next 6 Months
+- Year-over-Year Growth Analysis
+- Executive Scorecard vs Target
+- Business Performance Summary
+- <img width="667" height="374" alt="Screenshot 2026-12-21 133516" src="https://github.com/user-attachments/assets/b9717ff4-006a-4b1b-8443-940f8397cdfa" />
+
+
+## 📈 Key Performance Indicators
+
+The dashboard tracks important business KPIs, including:
+
+| KPI | Purpose |
+|---|---|
+| Total Revenue | Measures overall sales |
+| Total Profit | Measures business profitability |
+| Profit Margin % | Evaluates profitability |
+| Total Orders | Tracks order volume |
+| Revenue per Dealer | Measures dealer productivity |
+| Inventory Turnover | Evaluates inventory efficiency |
+| Target Achievement % | Compares actual vs target |
+| YoY Growth % | Measures year-over-year growth |
+
+## 🛠️ Tools & Technologies
+
+- **Power BI Desktop** – Dashboard development and data visualization
+- **Power Query** – Data cleaning and transformation
+- **DAX** – Measures, calculations, and KPI development
+- **Microsoft Excel** – Dataset handling and preparation
+- **Data Modeling** – Relationships between fact and dimension tables
+
+## 🗂️ Data Model
+
+The project uses a structured data model containing fact and dimension tables.
+
+**Dimension Tables**
+- DimCustomer
+- DimDate
+- DimDealer
+- DimProduct
+- DimRegion
+
+**Fact Tables**
+- FactSales
+- FactTargets
+- FactInventory
+- FactDealerVisits
+
+Additional supporting tables include ProductCostMaster, MarketingCampaigns, and Scorecard Metrics.
+
+## 🔍 Business Insights
+
+The dashboard helps answer important business questions:
+
+1. Which regions and states generate the highest revenue?
+2. Which products and categories contribute most to profitability?
+3. Which dealers are performing best?
+4. How are revenue and profit changing over time?
+5. Is the business achieving its sales and profit targets?
+6. What does the next six-month revenue outlook indicate?
+
+## 🎯 Project Objectives
+
+- Build an interactive business intelligence solution.
+- Monitor sales and profitability.
+- Compare actual performance against targets.
+- Analyze regional, product, and dealer performance.
+- Identify trends and growth opportunities.
+- Support better business decision-making.
+
+## 📸 Dashboard Screenshots
+
+Add your dashboard screenshots below:
+
+### Executive Overview
+![Executive Overview](assets/executive-overview.png)
+
+### Regional Performance
+![Regional Performance](assets/regional-performance.png)
+
+### Product Analytics
+![Product Analytics](assets/product-analytics.png)
+
+### Dealer Performance
+![Dealer Performance](assets/dealer-performance.png)
+
+### Trends & Executive Summary
+![Trends & Executive Summary](assets/trends-executive-summary.png)
+
+## 💡 What I Learned
+
+Through this project, I gained practical experience in:
+
+- Data cleaning and transformation using Power Query.
+- Creating relationships between multiple tables.
+- Writing DAX measures.
+- Building interactive dashboards.
+- Designing KPI cards and scorecards.
+- Creating time intelligence calculations.
+- Analyzing business trends and performance.
+- Presenting insights through professional visualizations.
+
+## 👩‍💻 Author
+
+**Data Analytics Portfolio Project**
+
+Developed using Microsoft Power BI.
+
+---
+
+⭐ If you find this project useful, feel free to explore the dashboards and share your feedback.
+
+**Thank you for visiting!**
