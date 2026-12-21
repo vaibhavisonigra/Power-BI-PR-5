@@ -30,7 +30,6 @@ The main objective is to help business stakeholders monitor performance, identif
 - Revenue and Profit performance
 - Target Achievement %
 - Key business performance indicators
-- <img width="670" height="375" alt="Screenshot 2026-12-21 133327" src="https://github.com/user-attachments/assets/2c310bd2-c692-40db-a05b-823f0caaa394" />
 
 
 ### 2. Regional Performance
@@ -40,8 +39,7 @@ The main objective is to help business stakeholders monitor performance, identif
 - Profit Margin Analysis
 - Top Performing States
 - Geographical Sales Performance
-- <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/94be18a5-77ad-42cd-8f0e-b61074db0990" />
-
+-
 
 ### 3. Product Analytics
 - Product-wise Revenue
@@ -50,7 +48,7 @@ The main objective is to help business stakeholders monitor performance, identif
 - Top 10 Products
 - Inventory Analysis
 - Revenue and Profit Comparison
-- <img width="676" height="379" alt="Screenshot 2026-12-21 133434" src="https://github.com/user-attachments/assets/85521fe4-1555-4969-a752-4a2a5649267a" />
+
 
 
 
@@ -64,7 +62,7 @@ The main objective is to help business stakeholders monitor performance, identif
 - Dealer Satisfaction Analysis
 - Revenue by Dealer Type
 - Dealer Location Analysis
-- <img width="670" height="374" alt="Screenshot 2026-12-21 133451" src="https://github.com/user-attachments/assets/5cb4baae-bfb3-46fc-af8e-5aaa7e6f8581" />
+- 
 
 
 ### 5. Trends & Executive Summary
@@ -75,7 +73,7 @@ The main objective is to help business stakeholders monitor performance, identif
 - Year-over-Year Growth Analysis
 - Executive Scorecard vs Target
 - Business Performance Summary
-- <img width="667" height="374" alt="Screenshot 2026-12-21 133516" src="https://github.com/user-attachments/assets/b9717ff4-006a-4b1b-8443-940f8397cdfa" />
+- 
 
 
 ## 📈 Key Performance Indicators
@@ -145,19 +143,22 @@ The dashboard helps answer important business questions:
 Add your dashboard screenshots below:
 
 ### Executive Overview
-![Executive Overview](assets/executive-overview.png)
+![Executive Overview] <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/94be18a5-77ad-42cd-8f0e-b61074db0990" />
+
 
 ### Regional Performance
-![Regional Performance](assets/regional-performance.png)
+![Regional Performance] <img width="676" height="374" alt="Screenshot 2026-12-21 133404" src="https://github.com/user-attachments/assets/94be18a5-77ad-42cd-8f0e-b61074db0990" />
+
+
 
 ### Product Analytics
-![Product Analytics](assets/product-analytics.png)
+![Product Analytics] <img width="676" height="379" alt="Screenshot 2026-12-21 133434" src="https://github.com/user-attachments/assets/85521fe4-1555-4969-a752-4a2a5649267a" />
 
 ### Dealer Performance
-![Dealer Performance](assets/dealer-performance.png)
+![Dealer Performance]<img width="670" height="374" alt="Screenshot 2026-12-21 133451" src="https://github.com/user-attachments/assets/5cb4baae-bfb3-46fc-af8e-5aaa7e6f8581" />
 
 ### Trends & Executive Summary
-![Trends & Executive Summary](assets/trends-executive-summary.png)
+![Trends & Executive Summary] <img width="667" height="374" alt="Screenshot 2026-12-21 133516" src="https://github.com/user-attachments/assets/b9717ff4-006a-4b1b-8443-940f8397cdfa" />
 
 ## 💡 What I Learned
 
